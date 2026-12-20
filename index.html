@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light}html{scroll-behavior:smooth}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<title>Md Fuad Ali Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Colourful engineer portfolio with short video clips of IoT dashboards, Siemens S7 PLC and TIA Portal work, SCADA widgets, servo drives, sluice gate automation, Python tools and control panel wiring. Filter projects by IoT, PLC, SCADA, simulation, Python and panel. Contact buttons for WhatsApp, Messenger, Facebook, LinkedIn and Instagram, and an owner-only edit mode.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: full-bleed teal hero with portrait and colour blocks, filter pills, colour-coded hard-shadow project cards, services, tools, orange contact band with QR, floating WhatsApp, owner-only edit bar. */
+:root{
+  --bg:#e8f3f0; --surface:#ffffff; --fg:#0c1b2a; --muted:#44586a; --edge:#0c1b2a;
+  --hero:#06453f; --on-hero:#ffffff; --on-color:#0c1b2a;
+  --c1:#14b8a6; --c2:#ff7a2f; --c3:#4f8df7; --c4:#ffc933; --ok:#128c4a; --bad:#c0392b;
+  --display:"Space Grotesk","Segoe UI",system-ui,sans-serif;
+  --body:"Inter","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bn:"Noto Sans Bengali","Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a1420; --surface:#122030; --fg:#eaf2f9; --muted:#9db0c2; --edge:#4b6178;
+  --hero:#052d29; --c1:#2dd4bf; --c2:#ff8a47; --c3:#6aa3ff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a1420; --surface:#122030; --fg:#eaf2f9; --muted:#9db0c2; --edge:#4b6178;
+  --hero:#052d29; --c1:#2dd4bf; --c2:#ff8a47; --c3:#6aa3ff; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--c4);outline-offset:3px}
+.in{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.07em;text-transform:uppercase}
+
+.hero{background:var(--hero);color:var(--on-hero);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 16px);padding-bottom:64px;position:relative;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.22)}
+.nav nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{text-decoration:none;padding:6px 12px;border-radius:99px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.nav a:hover{background:var(--c4);color:var(--on-color)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-top:48px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-block;padding:5px 12px;border-radius:3px;font-weight:600;border:2px solid var(--on-color);color:var(--on-color)}
+.tag.t1{background:var(--c4)} .tag.t2{background:var(--c1)} .tag.t3{background:var(--surface);color:var(--fg);border-color:var(--surface)}
+.hero h1{font-size:clamp(2.6rem,8.5vw,5.2rem);font-weight:700;letter-spacing:-.03em;margin:20px 0 14px;overflow-wrap:anywhere}
+.lead{font-size:1.15rem;max-width:32em;margin:0 0 10px;opacity:.95}
+.bn{font-family:var(--bn);font-size:1.05rem;font-weight:600;color:var(--c1);margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border:2px solid var(--on-hero);border-radius:4px;text-decoration:none;font-weight:600}
+.btn.pri{background:var(--c2);border-color:var(--c2);color:var(--on-color);box-shadow:4px 4px 0 var(--on-hero)}
+.btn:hover{transform:translate(-2px,-2px)}
+.portrait{position:relative;width:min(100%,360px);aspect-ratio:1/1;margin-inline:auto}
+.portrait .disc{position:absolute;inset:0;border-radius:50%;background:var(--c4)}
+.portrait .ring{position:absolute;inset:14px;border-radius:50%;overflow:hidden;border:6px solid var(--c2);background:var(--c3)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.portrait .blk{position:absolute;width:26%;aspect-ratio:1/1;background:var(--c1);right:-4%;bottom:6%;border-radius:4px;transform:rotate(12deg)}
+.portrait .blk.b2{background:var(--c3);width:16%;left:-3%;top:8%;right:auto;bottom:auto;border-radius:50%}
+.portrait .badge{position:absolute;left:-2%;bottom:10%;background:var(--c1);color:var(--on-color);padding:7px 12px;border-radius:3px;transform:rotate(-5deg);font-weight:700;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;box-shadow:3px 3px 0 var(--on-color);max-width:80%}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-34px;position:relative}
+.stat{padding:16px 16px 14px;border:2px solid var(--on-color);border-radius:6px;color:var(--on-color);background:var(--c);box-shadow:4px 4px 0 var(--on-color)}
+.stat b{display:block;font-family:var(--display);font-size:1.5rem}
+
+section{padding-top:64px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.sh h2{font-size:clamp(1.9rem,5vw,2.8rem)}
+.sh h2 mark{background:linear-gradient(transparent 58%,var(--c));color:inherit;padding:0 4px}
+.sh .mono{color:var(--muted)}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.fbtn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:2px solid var(--edge);border-radius:99px;background:var(--surface);font-weight:600;font-size:.95rem}
+.fbtn small{font-family:var(--mono);font-size:11px;opacity:.7}
+.fbtn:hover{box-shadow:3px 3px 0 var(--c)}
+.fbtn[aria-pressed="true"]{background:var(--c);color:var(--on-color);border-color:var(--on-color);box-shadow:3px 3px 0 var(--on-color)}
+
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 30px;grid-auto-flow:dense}
+.card{background:var(--surface);border:2px solid var(--edge);border-radius:6px;box-shadow:7px 7px 0 var(--c);display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.card.is-hidden{opacity:.45}
+.media{display:block;width:100%;aspect-ratio:16/9;background:#0c1b2a;object-fit:cover}
+.cb{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.chip{align-self:flex-start;background:var(--c);color:var(--on-color);padding:3px 10px;border-radius:3px;font-weight:600}
+.card h3{font-size:1.4rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.pills span{font-family:var(--mono);font-size:11.5px;padding:3px 8px;border:1.5px solid var(--edge);border-radius:99px}
+.hide-btn{align-self:flex-start;border:2px solid var(--edge);background:var(--surface);border-radius:4px;padding:4px 10px;font-size:.85rem}
+.empty{grid-column:1/-1;padding:28px;border:2px dashed var(--edge);border-radius:6px;color:var(--muted)}
+
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.s{padding:20px;border-radius:6px;background:var(--c);color:var(--on-color);border:2px solid var(--on-color);min-width:0}
+.s h3{font-size:1.2rem;margin-bottom:8px}
+.s p{margin:0;font-size:.95rem}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools span{font-family:var(--mono);font-size:13px;padding:8px 14px;border-radius:4px;background:var(--c);color:var(--on-color);font-weight:500}
+
+.contact{margin-top:72px;background:var(--c2);color:var(--on-color);padding-block:56px calc(40px + env(safe-area-inset-bottom,0px))}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.contact h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:12px}
+.contact p{margin:0 0 20px;font-size:1.05rem}
+.qr{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.qr img{width:170px;height:170px;border:2px solid var(--on-color);border-radius:6px;box-shadow:4px 4px 0 var(--on-color);background:#fff}
+.cl{display:grid;gap:12px}
+.cbtn{display:flex;align-items:center;gap:14px;padding:12px 14px;border:2px solid var(--on-color);border-radius:6px;background:var(--b);color:#fff;text-decoration:none;box-shadow:4px 4px 0 var(--on-color);min-width:0}
+.cbtn:hover{transform:translate(-2px,-2px)}
+.cbtn i{font-style:normal;flex:none;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-family:var(--display);font-weight:700}
+.cbtn span{display:flex;flex-direction:column;min-width:0}
+.cbtn b{font-family:var(--display);font-size:1.05rem}
+.cbtn small{opacity:.92;overflow-wrap:anywhere}
+.cedit{display:grid;gap:6px;padding:12px;border:2px solid var(--on-color);border-radius:6px;background:var(--surface);color:var(--fg)}
+.cedit input{width:100%;padding:8px 10px;border:2px solid var(--edge);border-radius:4px;background:var(--bg);color:var(--fg);font:inherit;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:34px;padding-top:14px;border-top:2px solid var(--on-color)}
+.own{display:inline-flex;align-items:center;gap:8px;background:var(--on-color);color:#fff;border:2px solid var(--on-color);border-radius:99px;padding:7px 14px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+.own:hover{background:var(--surface);color:var(--fg)}
+
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:var(--ok);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:99px;border:2px solid var(--on-color);box-shadow:4px 4px 0 var(--on-color)}
+.fab:hover{transform:translate(-2px,-2px)}
+body.editing .fab{display:none}
+
+[contenteditable]{outline:2px dashed var(--c4);outline-offset:3px;border-radius:2px;cursor:text;min-width:2ch}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--on-color);color:#fff;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;border-top:3px solid var(--c4)}
+.bar b{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--c4)}
+.bar .dirty{font-size:.85rem;opacity:.85}
+.bar button{border:2px solid #fff;background:transparent;color:#fff;border-radius:4px;padding:7px 14px;font-weight:600}
+.bar button.go{background:var(--c4);border-color:var(--c4);color:#0c1b2a}
+.bar button:disabled{opacity:.5;cursor:default}
+body.editing{padding-bottom:84px}
+
+.veil{position:fixed;inset:0;z-index:60;background:rgba(6,14,22,.72);display:grid;place-items:center;padding:16px}
+.dlg{width:min(420px,100%);background:var(--surface);color:var(--fg);border:2px solid var(--edge);border-radius:8px;box-shadow:8px 8px 0 var(--c4);padding:22px;display:grid;gap:12px}
+.dlg h3{font-size:1.4rem}
+.dlg p{margin:0;color:var(--muted);font-size:.95rem}
+.dlg label{font-size:.85rem;font-weight:600}
+.dlg input{width:100%;padding:10px 12px;border:2px solid var(--edge);border-radius:4px;background:var(--bg);color:var(--fg);font:inherit}
+.dlg .err{color:var(--bad);font-size:.9rem;min-height:1.2em}
+.dlg .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.dlg button{border:2px solid var(--edge);background:var(--surface);border-radius:4px;padding:9px 16px;font-weight:600}
+.dlg button.go{background:var(--c1);border-color:var(--on-color);color:var(--on-color)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--on-color);color:#fff;padding:10px 18px;border-radius:99px;border:2px solid var(--c4);max-width:calc(100% - 32px);text-align:center}
+
+@media (max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+  .herogrid{grid-template-columns:1fr;gap:34px;padding-top:34px}
+  .portrait{width:min(78%,300px)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-26px}
+  .grid2{grid-template-columns:1fr;gap:30px}
+  .card{box-shadow:5px 5px 0 var(--c)}
+  .svc{grid-template-columns:1fr}
+  .cgrid{grid-template-columns:1fr}
+  section{padding-top:52px}
+  .fab span{display:none}
+  .fab{padding:14px}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.cbtn,.fab,.card{transition:transform .12s,box-shadow .12s}.card:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--c)}}
+</style>
+
+<div id="root"></div>
+<div id="modal"></div>
+<div id="bar"></div>
+<div id="toast" class="toast" hidden></div>
+<script id="seed" type="application/json">{"v": 1, "profile": {"name": "MD FUAD ALI", "role": "Automotion ", "degree": "PLC,Gui,scada,python,embedded... ", "place": "Iiot ---Nodered,THINKsboard", "lead": "I build IoT dashboards, Siemens PLC programs and factory simulations, so machines report what they are doing and people can see it live.", "bn": "IoT, PLC ও ইন্ডাস্ট্রিয়াল অটোমেশন সলিউশন", "badge": "Open to projects"}, "contacts": {"whatsapp": {"label": "WhatsApp", "url": "https://wa.me/8801318131281?s=t", "text": "+880 1318-131281"}, "messenger": {"label": "Messenger", "url": "https://m.me/fuad.ahmed.5876", "text": "fuad.ahmed.5876"}, "facebook": {"label": "Facebook", "url": "https://www.facebook.com/share/1deVcnHLo8/", "text": "Facebook profile"}, "linkedin": {"label": "LinkedIn", "url": "https://www.linkedin.com/in/fuad-hasan-63403826a", "text": "LinkedIn profile"}, "instagram": {"label": "Instagram", "url": "https://www.instagram.com/fuad.918/", "text": "@fuad.918"}, "youtube": {"label": "YouTube", "url": "https://youtube.com/@fuadhasan918", "text": "SCIENCE & TECHNOLOGY "}}, "projects": [{"kind": "video", "src": "water-tank.mp4", "poster": "poster-water-tank.jpg", "title": "Water tank control", "chip": "Live monitoring", "desc": "A Factory IO tank runs under S7 PLC control while ThingsBoard shows fill and discharge gauges, valve states, a data table and start and stop buttons.", "cats": ["iot", "plc", "sim"], "pills": ["ThingsBoard", "Factory IO", "S7-PLCSIM"], "color": 1, "hidden": false}, {"kind": "video", "src": "scada-widgets.mp4", "poster": "poster-scada-widgets.jpg", "title": "SCADA widgets and dashboards", "chip": "SCADA", "desc": "ThingsBoard widget bundles with SCADA fluid symbols, gauges, alarm and count widgets, fed by a Node-RED flow that reads PLC tank data.", "cats": ["scada", "iot"], "pills": ["ThingsBoard", "SCADA", "Node-RED"], "color": 2, "hidden": false}, {"kind": "video", "src": "plc-network.mp4", "poster": "poster-plc-network.jpg", "title": "Siemens PLC network", "chip": "Control engineering", "desc": "TIA Portal logic on an S7-1500 CPU and S7-1200 G2, linked over PROFINET with OPC UA and Ethernet, tested on a virtual plant before any hardware is touched.", "cats": ["plc", "sim"], "pills": ["TIA Portal", "PROFINET", "OPC UA"], "color": 3, "hidden": false}, {"kind": "video", "src": "servo-v90.mp4", "poster": "poster-servo-v90.jpg", "title": "Servo drives on PROFINET", "chip": "Drives and motion", "desc": "A SIMATIC panel and S7-1500 CPU command three SINAMICS V90 PN servo drives over PROFINET RT, with flows that read OPC UA variables.", "cats": ["plc"], "pills": ["S7-1500", "SINAMICS V90 PN", "OPC UA"], "color": 4, "hidden": false}, {"kind": "video", "src": "sluice-gate.mp4", "poster": "poster-sluice-gate.jpg", "title": "Sluice gate control", "chip": "Process control", "desc": "A SIMATIC panel and S7-1500 CPU drive a sluice gate through a SINAMICS V90 PN. Flow-based logic reads OPC UA variables and passes the data on over HTTP.", "cats": ["plc", "iot"], "pills": ["S7-1500", "SINAMICS V90 PN", "OPC UA"], "color": 1, "hidden": false}, {"kind": "video", "src": "sluice-system.mp4", "poster": "poster-sluice-system.jpg", "title": "Sluice gate automation system", "chip": "Full data chain", "desc": "Five gates with open, close, limit switch, motor and position data in DB1. Node-RED reads it over the S7 protocol, stores it, and publishes by MQTT to ThingsBoard and a local PyQt5 app. PLCSIM Advanced runs the simulation.", "cats": ["iot", "plc", "python", "sim"], "pills": ["S7 protocol", "Node-RED", "MQTT", "PLCSIM Advanced", "PyQt5"], "color": 2, "hidden": false}, {"kind": "video", "src": "python-s7.mp4", "poster": "poster-python-s7.jpg", "title": "S7 data analysis in Python", "chip": "Data and software", "desc": "A desktop app with gate switches and a live table. A Python flow fetches S7 data, parses it and charts averages such as valve position and flow rate.", "cats": ["python", "plc"], "pills": ["Python", "S7 data", "Charts"], "color": 3, "hidden": false}, {"kind": "video", "src": "canopen-panel.mp4", "poster": "poster-canopen-panel.jpg", "title": "CANopen module in a control panel", "chip": "Panel wiring", "desc": "A CANopen module wired into a control panel with DIN-rail terminals, numbered wire markers, a labelled CAN bus cable and status lamps for power, run and error.", "cats": ["panel", "plc"], "pills": ["CANopen", "Control panel", "DIN rail"], "color": 4, "hidden": false}, {"kind": "image", "src": "p-thingsboard.jpg", "alt": "ThingsBoard Smart factory dashboard with gauges, charts and status lamps", "title": "Smart Factory Dashboard", "chip": "IoT", "desc": "Temperature, humidity, vibration, light level, LED state and motion, live from field devices.", "cats": ["iot"], "pills": ["ThingsBoard", "Sensors"], "color": 1, "hidden": false}, {"kind": "image", "src": "p-dash.jpg", "alt": "Analytics panel with line chart, bar chart, ring gauge and donut", "title": "Operations Analytics Panel", "chip": "Reporting", "desc": "Trends, monthly totals and completion rate on one screen for managers.", "cats": ["scada"], "pills": ["Charts", "Reporting"], "color": 3, "hidden": false}, {"kind": "image", "src": "p-vessel.jpg", "alt": "Python vessel status manager code over a patrol ship at sea", "title": "Vessel Status Manager", "chip": "Python", "desc": "An object oriented menu tool that tracks each vessel and reports its status.", "cats": ["python"], "pills": ["Python", "Menu system"], "color": 4, "hidden": false}], "services": [{"title": "IoT dashboards", "desc": "Connect sensors to the cloud and build live screens with gauges, charts, alarms and status lamps."}, {"title": "PLC programming", "desc": "Siemens S7 programs in TIA Portal, from single machines to networked cells."}, {"title": "Simulation first", "desc": "Test control logic on a virtual plant and find mistakes before they cost downtime."}, {"title": "Python and data tools", "desc": "Node-RED flows, MQTT, databases and desktop apps that fit how your team works."}], "tools": ["ThingsBoard", "TIA Portal", "SIMATIC S7-1500", "S7-1200 G2", "Factory IO", "PLCSIM", "PROFINET", "OPC UA", "Node-RED", "MQTT", "CANopen", "SINAMICS V90 PN", "Python"], "pw": null}</script>
+<script>
+(function(){
+'use strict';
+var CATS=[{id:'all',label:'All'},{id:'iot',label:'IoT'},{id:'plc',label:'PLC'},{id:'scada',label:'SCADA'},{id:'sim',label:'Simulation'},{id:'python',label:'Python'},{id:'panel',label:'Panel'}];
+function ensure(s){s.contacts=s.contacts||{};if(!s.contacts.youtube)s.contacts.youtube={label:'YouTube',url:'',text:'YouTube channel'};return s;}
+var state=ensure(JSON.parse(document.getElementById('seed').textContent));
+var saved=JSON.stringify(state), filter='all', editing=false, dirty=false, io=null;
+var root=document.getElementById('root'), modal=document.getElementById('modal'), bar=document.getElementById('bar'), toastEl=document.getElementById('toast');
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function url(u){u=String(u||'');return /^https:\/\//i.test(u)?u:'#';}
+function ea(path){return editing?' contenteditable="plaintext-only" spellcheck="false" data-k="'+esc(path)+'"':'';}
+function getP(p){return p.split('.').reduce(function(o,k){return o==null?o:o[k];},state);}
+function setP(p,v){var a=p.split('.'),o=state;for(var i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v;}
+function store(k,v){try{if(v===undefined)return sessionStorage.getItem(k);if(v===null)sessionStorage.removeItem(k);else sessionStorage.setItem(k,v);}catch(e){}return null;}
+
+var ICON={whatsapp:'WA',messenger:'M',facebook:'f',linkedin:'in',instagram:'IG',youtube:'YT'};
+var BRAND={whatsapp:'#128c4a',messenger:'#0a6fe0',facebook:'#1768d8',linkedin:'#0a66c2',instagram:'linear-gradient(135deg,#e1306c,#833ab4)',youtube:'#c4161c'};
+
+function hero(){var p=state.profile;return '<header class="hero"><div class="in">'+
+ '<div class="nav"><span class="mono">Portfolio · IoT &amp; Automation</span><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></div>'+
+ '<div class="herogrid"><div>'+
+ '<div class="tags"><span class="tag t1 mono"'+ea('profile.role')+'>'+esc(p.role)+'</span><span class="tag t2 mono"'+ea('profile.degree')+'>'+esc(p.degree)+'</span><span class="tag t3 mono"'+ea('profile.place')+'>'+esc(p.place)+'</span></div>'+
+ '<h1'+ea('profile.name')+'>'+esc(p.name)+'</h1>'+
+ '<p class="lead"'+ea('profile.lead')+'>'+esc(p.lead)+'</p>'+
+ '<p class="bn"'+ea('profile.bn')+'>'+esc(p.bn)+'</p>'+
+ '<div class="btns"><a class="btn pri" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div></div>'+
+ '<div class="portrait"><i class="blk b2"></i><i class="blk"></i><div class="disc"></div><div class="ring"><img src="portrait.jpg" alt="Portrait of '+esc(p.name)+'"></div><span class="badge"'+ea('profile.badge')+'>'+esc(p.badge)+'</span></div>'+
+ '</div></div></header>';}
+
+function stats(){return '<div class="stats"><div class="stat" style="--c:var(--c1)"><b>IoT</b><span class="mono">Sensors to cloud</span></div><div class="stat" style="--c:var(--c2)"><b>PLC</b><span class="mono">Siemens S7 + TIA</span></div><div class="stat" style="--c:var(--c3)"><b>SCADA</b><span class="mono">Dashboards, MQTT</span></div><div class="stat" style="--c:var(--c4)"><b>Python</b><span class="mono">Custom tools</span></div></div>';}
+
+function visible(p){return editing||!p.hidden;}
+function inCat(p,c){return c==='all'||(p.cats||[]).indexOf(c)>-1;}
+function filtersHTML(){return CATS.map(function(c){var n=state.projects.filter(function(p){return visible(p)&&inCat(p,c.id);}).length;if(c.id!=='all'&&!n)return '';return '<button class="fbtn" data-filter="'+c.id+'" style="--c:var(--c'+(1+CATS.indexOf(c)%4)+')" aria-pressed="'+(filter===c.id)+'">'+esc(c.label)+'<small>'+n+'</small></button>';}).join('');}
+function cardHTML(p,i){
+ var media=p.kind==='video'?'<video class="media" src="'+esc(p.src)+'" poster="'+esc(p.poster)+'" muted loop playsinline controls preload="metadata" aria-label="Clip: '+esc(p.title)+'"></video>':'<img class="media" src="'+esc(p.src)+'" alt="'+esc(p.alt||p.title)+'" loading="lazy">';
+ return '<article class="card'+(p.hidden?' is-hidden':'')+'" style="--c:var(--c'+(p.color||1)+')">'+media+'<div class="cb"><span class="chip mono"'+ea('projects.'+i+'.chip')+'>'+esc(p.chip)+'</span><h3'+ea('projects.'+i+'.title')+'>'+esc(p.title)+'</h3><p'+ea('projects.'+i+'.desc')+'>'+esc(p.desc)+'</p><div class="pills">'+(p.pills||[]).map(function(x){return '<span>'+esc(x)+'</span>';}).join('')+'</div>'+(editing?'<button class="hide-btn" data-act="hide" data-i="'+i+'">'+(p.hidden?'Show on page':'Hide from page')+'</button>':'')+'</div></article>';}
+function gridHTML(){var out=state.projects.map(function(p,i){return visible(p)&&inCat(p,filter)?cardHTML(p,i):'';}).join('');return out||'<div class="empty">No projects in this group yet.</div>';}
+function projects(){return '<section id="projects"><div class="sh"><h2>My <mark style="--c:var(--c2)">projects</mark></h2><span class="mono">Tap a button to filter</span></div><div class="filters" id="filters" role="group" aria-label="Project filter">'+filtersHTML()+'</div><div class="grid2" id="grid">'+gridHTML()+'</div></section>';}
+function services(){return '<section id="services"><div class="sh"><h2>What I can do <mark style="--c:var(--c4)">for you</mark></h2><span class="mono">For customers</span></div><div class="svc">'+state.services.map(function(s,i){return '<div class="s" style="--c:var(--c'+(1+i%4)+')"><h3'+ea('services.'+i+'.title')+'>'+esc(s.title)+'</h3><p'+ea('services.'+i+'.desc')+'>'+esc(s.desc)+'</p></div>';}).join('')+'</div></section>'+
+ '<section id="tools"><div class="sh"><h2>Tools I <mark style="--c:var(--c1)">use</mark></h2></div><div class="tools">'+state.tools.map(function(t,i){return '<span style="--c:var(--c'+(1+i%4)+')">'+esc(t)+'</span>';}).join('')+'</div></section>';}
+function contact(){
+ var order=['whatsapp','messenger','facebook','linkedin','instagram','youtube'];
+ var list=order.map(function(k){var c=state.contacts[k];if(!c)return '';if(!editing&&!/^https:\/\//i.test(c.url||''))return '';
+  if(editing)return '<div class="cedit"><b>'+esc(c.label)+'</b><input data-k="contacts.'+k+'.url" placeholder="Paste your link here (https://...)" value="'+esc(c.url)+'" aria-label="'+esc(c.label)+' link"><input data-k="contacts.'+k+'.text" value="'+esc(c.text)+'" aria-label="'+esc(c.label)+' text"></div>';
+  return '<a class="cbtn" style="--b:'+BRAND[k]+'" href="'+esc(url(c.url))+'" target="_blank" rel="noopener"><i>'+ICON[k]+'</i><span><b>'+esc(c.label)+'</b><small>'+esc(c.text)+'</small></span></a>';}).join('');
+ return '<footer id="contact" class="contact"><div class="in"><div class="cgrid"><div><h2>Have a machine that needs to talk?</h2><p>Tell me what you have and what you want to see on screen. Message me on any app and I will reply with a plan and a quote.</p><div class="qr"><img src="qr.jpg" alt="Instagram QR code" width="170" height="170"><div><b>Scan to follow</b><br><span class="mono">'+esc((state.contacts.instagram||{}).text||'')+'</span></div></div></div><div class="cl">'+list+'</div></div>'+
+ '<div class="foot"><span class="mono">© 2026 '+esc(state.profile.name)+' · '+esc(state.profile.place)+'</span></div></div></footer>'+
+ '<a class="fab" href="'+esc(url((state.contacts.whatsapp||{}).url))+'" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><b>WA</b><span>WhatsApp me</span></a>';}
+
+function renderAll(){root.innerHTML=hero()+'<main><div class="in">'+stats()+projects()+services()+'</div></main>'+contact();document.body.classList.toggle('editing',editing);watchVideos();drawBar();}
+function renderGrid(){document.getElementById('filters').innerHTML=filtersHTML();document.getElementById('grid').innerHTML=gridHTML();watchVideos();}
+function drawBar(){bar.innerHTML=editing?'<div class="bar"><b>Editing</b><span class="dirty">'+(dirty?'Unsaved changes':'No changes yet')+'</span><button class="go" data-act="save"'+(dirty?'':' disabled')+'>Save</button><button data-act="pw">Change password</button><button data-act="exit">Exit</button></div>':'';}
+function watchVideos(){
+ if(io){io.disconnect();io=null;}
+ var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(calm||!('IntersectionObserver' in window))return;
+ io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&e.intersectionRatio>=.6){var r=v.play();if(r&&r.catch)r.catch(function(){});}else v.pause();});},{threshold:[0,.6]});
+ [].forEach.call(document.querySelectorAll('video'),function(v){io.observe(v);});}
+
+var tt=null;
+function toast(m){toastEl.textContent=m;toastEl.hidden=false;clearTimeout(tt);tt=setTimeout(function(){toastEl.hidden=true;},3800);}
+
+/* password */
+function b64e(u){var s='';for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s);}
+function b64d(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+async function derive(pw,salt,iter){var k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);var bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:salt,iterations:iter,hash:'SHA-256'},k,256);return b64e(new Uint8Array(bits));}
+async function makePw(pw){var salt=crypto.getRandomValues(new Uint8Array(16));return {s:b64e(salt),i:150000,h:await derive(pw,salt,150000)};}
+async function checkPw(pw){var p=state.pw;if(!p)return false;var h=await derive(pw,b64d(p.s),p.i);return h===p.h;}
+
+function dialog(html,onSubmit){
+ modal.innerHTML='<div class="veil"><form class="dlg" novalidate>'+html+'</form></div>';
+ var f=modal.querySelector('form');var first=f.querySelector('input');if(first)first.focus();
+ f.addEventListener('submit',function(e){e.preventDefault();onSubmit(f);});
+ f.addEventListener('click',function(e){if(e.target.getAttribute&&e.target.getAttribute('data-close')!==null){e.preventDefault();closeDialog();}});
+}
+function closeDialog(){modal.innerHTML='';}
+function say(f,m){var e=f.querySelector('.err');if(e)e.textContent=m;}
+function info(title,text){dialog('<h3>'+esc(title)+'</h3><p>'+esc(text)+'</p><div class="row"><button class="go" data-close>OK</button></div>',function(){closeDialog();});}
+
+function setPwDialog(first){
+ dialog('<h3>'+(first?'Set your edit password':'Change password')+'</h3><p>'+(first?'Choose a password. You will need it every time you edit this page.':'Enter a new password.')+'</p><label for="pw1">New password (6+ characters)</label><input id="pw1" type="password" autocomplete="new-password"><label for="pw2">Repeat password</label><input id="pw2" type="password" autocomplete="new-password"><div class="err" role="alert"></div><div class="row"><button data-close>Cancel</button><button class="go" type="submit">Save password</button></div>',async function(f){
+  var a=f.querySelector('#pw1').value,b=f.querySelector('#pw2').value;
+  if(a.length<6){say(f,'Use at least 6 characters.');return;}
+  if(a!==b){say(f,'The two passwords do not match.');return;}
+  say(f,'Saving...');
+  var old=state.pw;
+  try{state.pw=await makePw(a);}catch(e){state.pw=old;say(f,'This browser cannot protect a password here.');return;}
+  var ok=await saveNow();
+  if(!ok){state.pw=old;closeDialog();return;}
+  closeDialog();toast('Password saved');
+  store('fa-unlock','1');if(!editing)enterEdit();});}
+function askPwDialog(){
+ dialog('<h3>Owner edit</h3><p>Enter your password to edit this page.</p><label for="pw0">Password</label><input id="pw0" type="password" autocomplete="current-password"><div class="err" role="alert"></div><div class="row"><button data-close>Cancel</button><button class="go" type="submit">Unlock</button></div>',async function(f){
+  var v=f.querySelector('#pw0').value;say(f,'Checking...');
+  var ok=false;try{ok=await checkPw(v);}catch(e){}
+  if(!ok){say(f,'Wrong password.');return;}
+  closeDialog();store('fa-unlock','1');enterEdit();});}
+
+async function openEdit(){
+ if(editing)return;
+ var can=null;
+ try{if(window.claude&&window.claude.use){var u=await window.claude.use('user');if(u)can=await u.canEdit();}}catch(e){}
+ if(can===false){info('Owner only','Only the owner of this page can edit it. Open the page while signed in to the Claude account that owns it.');return;}
+ if(!state.pw){setPwDialog(true);return;}
+ if(store('fa-unlock')==='1'){enterEdit();return;}
+ askPwDialog();}
+function enterEdit(){editing=true;dirty=false;renderAll();toast('Editing is on. Tap any text to change it.');}
+function exitEdit(){editing=false;dirty=false;state=JSON.parse(saved);store('fa-unlock',null);renderAll();}
+
+async function saveNow(){
+ var art=null;try{if(window.claude&&window.claude.use)art=await window.claude.use('artifact');}catch(e){}
+ if(!art){toast('Saving is not available in this view.');return false;}
+ var json=JSON.stringify(state,null,1);
+ try{await art.publish({'data.json':{content:json,contentType:'application/json'}});saved=JSON.stringify(state);return true;}
+ catch(e){var c=e&&e.code;
+  if(c==='not_writer'||c==='not_granted')info('Cannot save','Only the page owner can save changes.');
+  else if(c==='conflict')info('Page was updated','A newer version exists. Reload the page and edit again.');
+  else if(c==='capability_disabled')info('Saving is off here','Saving is not available for this link. Open the page from your own Claude account.');
+  else if(c==='rate_limited')info('Slow down','Too many saves. Wait a moment and try again.');
+  else info('Not saved','Something went wrong. Your edits are still on the screen. Try again.');
+  return false;}}
+async function save(){var ok=await saveNow();if(ok){dirty=false;drawBar();toast('Saved. Everyone sees your changes.');}}
+
+/* events */
+root.addEventListener('click',function(e){
+ var t=e.target.closest('[data-filter],[data-act]');if(!t)return;
+ if(t.hasAttribute('data-filter')){filter=t.getAttribute('data-filter');renderGrid();return;}
+ var a=t.getAttribute('data-act');
+ if(a==='edit')openEdit();
+ else if(a==='hide'){var i=+t.getAttribute('data-i');state.projects[i].hidden=!state.projects[i].hidden;dirty=true;renderGrid();drawBar();}
+});
+bar.addEventListener('click',function(e){
+ var t=e.target.closest('[data-act]');if(!t)return;var a=t.getAttribute('data-act');
+ if(a==='save')save();
+ else if(a==='pw')setPwDialog(false);
+ else if(a==='exit'){if(dirty){dialog('<h3>Leave without saving?</h3><p>Your unsaved changes will be lost.</p><div class="row"><button data-close>Keep editing</button><button class="go" type="submit">Discard and exit</button></div>',function(){closeDialog();exitEdit();});}else exitEdit();}
+});
+root.addEventListener('input',function(e){
+ var el=e.target;var k=el.getAttribute&&el.getAttribute('data-k');if(!k)return;
+ var v=el.tagName==='INPUT'?el.value:el.textContent;setP(k,v);
+ if(!dirty){dirty=true;drawBar();}
+});
+root.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.getAttribute&&e.target.getAttribute('contenteditable')){e.preventDefault();}});
+
+renderAll();
+/* live data from the saved data.json (owner edits) */
+try{fetch('data.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+ if(!d||editing||!d.profile||!d.projects)return;
+ var d2=ensure(d);if(JSON.stringify(d2)!==saved){state=d2;saved=JSON.stringify(d2);renderAll();}
+}).catch(function(){});}catch(e){}
+})();
+</script>
+
+</body></html>
