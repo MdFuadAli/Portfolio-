@@ -1,0 +1,287 @@
+{
+ "v": 1,
+ "profile": {
+  "name": "MD FUAD ALI",
+  "role": "Automotion ",
+  "degree": "PLC,Gui,scada,python,embedded... ",
+  "place": "Iiot ---Nodered,THINKsboard",
+  "lead": "I build IoT dashboards, Siemens PLC programs and factory simulations, so machines report what they are doing and people can see it live.",
+  "bn": "IoT, PLC ও ইন্ডাস্ট্রিয়াল অটোমেশন সলিউশন",
+  "badge": "Open to projects"
+ },
+ "contacts": {
+  "whatsapp": {
+   "label": "WhatsApp",
+   "url": "https://wa.me/8801318131281?s=t",
+   "text": "+880 1318-131281"
+  },
+  "messenger": {
+   "label": "Messenger",
+   "url": "https://m.me/fuad.ahmed.5876",
+   "text": "fuad.ahmed.5876"
+  },
+  "facebook": {
+   "label": "Facebook",
+   "url": "https://www.facebook.com/share/1deVcnHLo8/",
+   "text": "Facebook profile"
+  },
+  "linkedin": {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/fuad-hasan-63403826a",
+   "text": "LinkedIn profile"
+  },
+  "instagram": {
+   "label": "Instagram",
+   "url": "https://www.instagram.com/fuad.918/",
+   "text": "@fuad.918"
+  },
+  "youtube": {
+   "label": "YouTube",
+   "url": "https://youtube.com/@fuadhasan918",
+   "text": "SCIENCE & TECHNOLOGY "
+  }
+ },
+ "projects": [
+  {
+   "kind": "video",
+   "src": "water-tank.mp4",
+   "poster": "poster-water-tank.jpg",
+   "title": "Water tank control",
+   "chip": "Live monitoring",
+   "desc": "A Factory IO tank runs under S7 PLC control while ThingsBoard shows fill and discharge gauges, valve states, a data table and start and stop buttons.",
+   "cats": [
+    "iot",
+    "plc",
+    "sim"
+   ],
+   "pills": [
+    "ThingsBoard",
+    "Factory IO",
+    "S7-PLCSIM"
+   ],
+   "color": 1,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "scada-widgets.mp4",
+   "poster": "poster-scada-widgets.jpg",
+   "title": "SCADA widgets and dashboards",
+   "chip": "SCADA",
+   "desc": "ThingsBoard widget bundles with SCADA fluid symbols, gauges, alarm and count widgets, fed by a Node-RED flow that reads PLC tank data.",
+   "cats": [
+    "scada",
+    "iot"
+   ],
+   "pills": [
+    "ThingsBoard",
+    "SCADA",
+    "Node-RED"
+   ],
+   "color": 2,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "plc-network.mp4",
+   "poster": "poster-plc-network.jpg",
+   "title": "Siemens PLC network",
+   "chip": "Control engineering",
+   "desc": "TIA Portal logic on an S7-1500 CPU and S7-1200 G2, linked over PROFINET with OPC UA and Ethernet, tested on a virtual plant before any hardware is touched.",
+   "cats": [
+    "plc",
+    "sim"
+   ],
+   "pills": [
+    "TIA Portal",
+    "PROFINET",
+    "OPC UA"
+   ],
+   "color": 3,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "servo-v90.mp4",
+   "poster": "poster-servo-v90.jpg",
+   "title": "Servo drives on PROFINET",
+   "chip": "Drives and motion",
+   "desc": "A SIMATIC panel and S7-1500 CPU command three SINAMICS V90 PN servo drives over PROFINET RT, with flows that read OPC UA variables.",
+   "cats": [
+    "plc"
+   ],
+   "pills": [
+    "S7-1500",
+    "SINAMICS V90 PN",
+    "OPC UA"
+   ],
+   "color": 4,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "sluice-gate.mp4",
+   "poster": "poster-sluice-gate.jpg",
+   "title": "Sluice gate control",
+   "chip": "Process control",
+   "desc": "A SIMATIC panel and S7-1500 CPU drive a sluice gate through a SINAMICS V90 PN. Flow-based logic reads OPC UA variables and passes the data on over HTTP.",
+   "cats": [
+    "plc",
+    "iot"
+   ],
+   "pills": [
+    "S7-1500",
+    "SINAMICS V90 PN",
+    "OPC UA"
+   ],
+   "color": 1,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "sluice-system.mp4",
+   "poster": "poster-sluice-system.jpg",
+   "title": "Sluice gate automation system",
+   "chip": "Full data chain",
+   "desc": "Five gates with open, close, limit switch, motor and position data in DB1. Node-RED reads it over the S7 protocol, stores it, and publishes by MQTT to ThingsBoard and a local PyQt5 app. PLCSIM Advanced runs the simulation.",
+   "cats": [
+    "iot",
+    "plc",
+    "python",
+    "sim"
+   ],
+   "pills": [
+    "S7 protocol",
+    "Node-RED",
+    "MQTT",
+    "PLCSIM Advanced",
+    "PyQt5"
+   ],
+   "color": 2,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "python-s7.mp4",
+   "poster": "poster-python-s7.jpg",
+   "title": "S7 data analysis in Python",
+   "chip": "Data and software",
+   "desc": "A desktop app with gate switches and a live table. A Python flow fetches S7 data, parses it and charts averages such as valve position and flow rate.",
+   "cats": [
+    "python",
+    "plc"
+   ],
+   "pills": [
+    "Python",
+    "S7 data",
+    "Charts"
+   ],
+   "color": 3,
+   "hidden": false
+  },
+  {
+   "kind": "video",
+   "src": "canopen-panel.mp4",
+   "poster": "poster-canopen-panel.jpg",
+   "title": "CANopen module in a control panel",
+   "chip": "Panel wiring",
+   "desc": "A CANopen module wired into a control panel with DIN-rail terminals, numbered wire markers, a labelled CAN bus cable and status lamps for power, run and error.",
+   "cats": [
+    "panel",
+    "plc"
+   ],
+   "pills": [
+    "CANopen",
+    "Control panel",
+    "DIN rail"
+   ],
+   "color": 4,
+   "hidden": false
+  },
+  {
+   "kind": "image",
+   "src": "p-thingsboard.jpg",
+   "alt": "ThingsBoard Smart factory dashboard with gauges, charts and status lamps",
+   "title": "Smart Factory Dashboard",
+   "chip": "IoT",
+   "desc": "Temperature, humidity, vibration, light level, LED state and motion, live from field devices.",
+   "cats": [
+    "iot"
+   ],
+   "pills": [
+    "ThingsBoard",
+    "Sensors"
+   ],
+   "color": 1,
+   "hidden": false
+  },
+  {
+   "kind": "image",
+   "src": "p-dash.jpg",
+   "alt": "Analytics panel with line chart, bar chart, ring gauge and donut",
+   "title": "Operations Analytics Panel",
+   "chip": "Reporting",
+   "desc": "Trends, monthly totals and completion rate on one screen for managers.",
+   "cats": [
+    "scada"
+   ],
+   "pills": [
+    "Charts",
+    "Reporting"
+   ],
+   "color": 3,
+   "hidden": false
+  },
+  {
+   "kind": "image",
+   "src": "p-vessel.jpg",
+   "alt": "Python vessel status manager code over a patrol ship at sea",
+   "title": "Vessel Status Manager",
+   "chip": "Python",
+   "desc": "An object oriented menu tool that tracks each vessel and reports its status.",
+   "cats": [
+    "python"
+   ],
+   "pills": [
+    "Python",
+    "Menu system"
+   ],
+   "color": 4,
+   "hidden": false
+  }
+ ],
+ "services": [
+  {
+   "title": "IoT dashboards",
+   "desc": "Connect sensors to the cloud and build live screens with gauges, charts, alarms and status lamps."
+  },
+  {
+   "title": "PLC programming",
+   "desc": "Siemens S7 programs in TIA Portal, from single machines to networked cells."
+  },
+  {
+   "title": "Simulation first",
+   "desc": "Test control logic on a virtual plant and find mistakes before they cost downtime."
+  },
+  {
+   "title": "Python and data tools",
+   "desc": "Node-RED flows, MQTT, databases and desktop apps that fit how your team works."
+  }
+ ],
+ "tools": [
+  "ThingsBoard",
+  "TIA Portal",
+  "SIMATIC S7-1500",
+  "S7-1200 G2",
+  "Factory IO",
+  "PLCSIM",
+  "PROFINET",
+  "OPC UA",
+  "Node-RED",
+  "MQTT",
+  "CANopen",
+  "SINAMICS V90 PN",
+  "Python"
+ ],
+ "pw": null
+}
